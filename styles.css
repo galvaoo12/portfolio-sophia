@@ -1,0 +1,120 @@
+*
+{
+    margin: 0;/*remover as margens do navegador*/
+    padding: 0;/*remove os prenchimentos do navegador*/
+    box-sizing: border-box;/*faz com que o tamanho dos elementos nao ultrapasse o tamanho definido*/
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+/*estilizar barra de navegação*/
+.navbar
+{
+    background-color: #020767;/*cor de fundo da barra de navegação*/
+    color:rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    
+}
+.navbar ul
+{
+   display :flex;
+   list-style-type:none;
+   margin: 0%; /*remove as margens da lista*/
+   padding: 0%; /*remove os prenchimentos da lista*/
+
+}
+.navbar ul li a
+{
+    color:rgb(255, 255, 255);
+    text-decoration: none;/*remove o sublinhado dos links*/
+    padding: 10px 20px;/*espaçamento entre os links*/
+    display: block;/*faz com que os links ocupem toda a área do elemento pai*/
+    border-radius: 5%;/*arredonda os cantos dos links*/
+    transition: 0.3s ease;/*transição suave para a mudança de cor de fundo*/
+   
+}
+.navbar ul li a:hover
+{
+    background-color: #ecf2fd;/*cor de fundo dos links ao passar o mouse*/
+    color: rgb(26, 21, 21);/*cor do texto dos links ao passar o mouse*/
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);/*sombra dos links ao passar o mouse*/
+    transform: translateY(-5px);/*levanta os links ao passar o mouse*/
+}
+
+/*Contanier que limita o tamanho do carrossel*/
+.slider{
+    margin: 20px auto; /*centraliza o carrossel*/
+    width: 800px; /*define a largura máxima do carrossel*/    
+    height: 400px; /*define a altura máxima do carrossel*/
+    overflow: hidden; /*oculta o conteúdo que ultrapassa o tamanho do carrossel*/
+    border-radius: 10px; /*arredonda os cantos do carrossel*/
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /*adiciona uma sombra ao redor do carrossel*/
+
+}
+.slider-content
+{
+    width: 400%; /*define a largura do conteúdo do carrossel*/
+    height: 100%; /*define a altura do conteúdo do carrossel*/
+    display: flex; /*faz com que os itens do carrossel fiquem em linha*/
+}
+
+.slider-content input
+{
+    display: none; /*oculta os botões de rádio*/   
+}
+/*estiliza as imagens do carrossel*/
+.slider-box
+{
+    width: 25%; /*define a largura de cada imagem do carrossel*/
+    transition: 0.7s; /*adiciona uma transição suave ao mudar de imagem*/
+}
+/*garante que as imagens ocupem toda a área do carrossel*/
+.slider-box img
+{
+    width: 800px; /*define a largura das imagens do carrossel*/
+    height: 400px; /*define a altura das imagens do carrossel*/
+    object-fit: cover; /*faz com que as imagens ocupem toda a área do carrossel*/
+   
+}
+/*logica de movimento :ajustado parar 4 imagens */
+
+/*IMAGEM 1 : MARGEM 0 */
+#radio1:checked ~ { margin-left: 0 ;}   
+
+/*IMAGEM 2 : PULA A PRIMEIRA 25% */
+#radio2:checked ~ { margin-left: -25% ;}
+
+/*IMAGEM 3 : PULA A SEGUNDA 50% */
+#radio3:checked ~ { margin-left: -50% ;}
+
+/*IMAGEM 4 : PULA A TERCEIRA 75% */
+#radio4:checked ~ { margin-left: -75% ;}
+
+/*estiliza os botões de navegação do carrossel*/
+.nav-manual
+{
+    position: absolute; /*posiciona os botões de navegação*/
+    width: 800px; /*define a largura dos botões de navegação*/
+    margin-top: -40px; /*posiciona os botões de navegação abaixo do carrossel*/
+    display: flex; /*faz com que os botões de navegação fiquem em linha*/
+    justify-content: center; /*centraliza os botões de navegação*/
+}
+.manual-btn
+{
+    border: 2px solid #ffffff; /*define a borda dos botões de navegação*/
+    padding: 5px; /*define o espaçamento interno dos botões de navegação*/
+    border-radius: 10px; /*arredonda os cantos dos botões de navegação*/
+    cursor: pointer; /*muda o cursor ao passar o mouse sobre os botões de navegação*/
+    transition: 0.3s ease; /*adiciona uma transição suave ao passar o mouse sobre os botões de navegação*/
+    margin-left: 15px; /*define o espaçamento entre os botões de navegação*/
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);/*sombra dos botões de navegação*/
+}
+
+.manual-btn:hover
+{
+    background-color: #ffffff; /*define a cor de fundo dos botões de navegação ao passar o mouse*/
+}

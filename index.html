@@ -3,36 +3,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>My first site</title>
 </head>
 <body>
-   
-    <body style="background-color: #022950; margin: 50; padding: 20px; font-family: Arial, sans-serif;"></body>
-    <section style="text-align: center;border: 2px solid #17328a; padding: 20px;">
-        
-        <h1 style="color:#17328a;">meu perfil</h1>
-        <img src="https://picsum.photos/200" 
-        style="width: 150px; border-radius: 50%; border: 3px solid #272a35;"
-        alt="foto de perfil">
+
+    <header class="navbar">
+        <div class "logo">MEU PROJETO</div>
+        <Nav>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">SOBRE MIM</a></li>
+                <li><a href="#">PROJETOS</a></li>
+                <li><a href="#">CONTATOS</a></li>
+            </ul>
+        </Nav>
+    </header>
+    <!--Quadradinho superior azul com o Título-->
+    <body style="background-color: #f5f6f8; margin: 0; padding: 10px;font-family: 'Courier New', Courier, monospace, serif; box-shadow: 0 4px 5px rgba(0, 36, 99, 0.9);"></body>
+        <section style="text-align: center; background-color: #0a163d; padding: 5px; box-shadow: 0 4px 5px rgba(250, 250, 250, 0.2)  ;">  
+        </section>
+    <!-- quadrado branco com borda azul com meu perfil -->
+    <br>
+        <!-- QUADRADO BRANCO COM BORDA -->
+    <section style="text-align: center; background-color: #ffffff; border: 2px solid #ffffff; padding: 20px; width: 90%; height: 90%; margin: 0 auto; border-radius: 20px;box-shadow: 0 4px 5px rgba(0, 36, 99, 0.2);">
+         <section style="text-align: center; background-color: #17328a; padding-left: 10%; padding-right: 10%; box-shadow: 0 4px 5px rgba(0, 36, 99, 0.2);">
+            <h1 style="text-align: center; padding: auto; color:#ffffff;">Meu Perfil</h1>
+         </section>
+        <br>
+        </br>
+        <img src="https://picsum.photos/200"    
+        style="width: 150px; border-radius: 100px; border: 1px solid #ffffff;box-shadow: 0 4px 5px rgba(0, 36, 99, 0.5);" alt="foto de perfil">
+        <br>
+        </br>
 
         <p style= "color:#192d3f; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif">   
             Estou aprendendo HTML para criar meu primeiro site! Estou animado para compartilhar minhas ideias e projetos com o mundo. Fique ligado para mais atualizações!
         </p>
-           
-        <button style ="background-color: #17328a; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">
-            Clique aqui!    
+            <br>
+            </br>
+        <button style ="background-color: #17328a; color: white; padding: 10px 20px; border: none; border-radius: 5px; box-shadow: 0 4px 5px rgba(0, 36, 99, 0.9); cursor: pointer; font-size: 16px;">
+            CLIQUE AQUI!
         </button>
-    
-    
-    
-    
-    
-    
     </section>
     
+    <section class="slider">
+        <div class="slider-content">
+            <input type="radio" name="btn-radio" id="radio1" checked>
+            <input type="radio" name="btn-radio" id="radio1">
+            <input type="radio" name="btn-radio" id="radio2">
+            <input type="radio" name="btn-radio" id="radio3">
+            <input type="radio" name="btn-radio" id="radio4">
+
+            <div class="slide-box first">
+                <img src="https://picsum.photos/id/10/800/400" alt="paisagem">
+            </div>
+
+            <div class="slide-box">
+                <img src="https://picsum.photos/id/20/800/400" alt="estudo">
+            </div>
+
+            <div class="slide-box">
+                <img src="https://picsum.photos/id/30/800/400" alt="caneca">
+            </div>
+    
+            <div class="slide-box">
+                <img src="https://picsum.photos/id/40/800/400" alt="gato">
+            </div>
+        
+            <div class="nav-auto">
+                <div class="auto-btn1"></div>
+                <div class="auto-btn2"></div>
+                <div class="auto-btn3"></div>
+                <div class="auto-btn4"></div>
+            </div>
+        </div>
+
+             <div class="nav-manual">
+                <label for="radio1" class="manual-btn"></label>
+                <label for="radio2" class="manual-btn"></label>
+                <label for="radio3" class="manual-btn"></label>
+                <label for="radio4" class="manual-btn"></label>
+            </div>
+
+    </section>
+
+    <script src="js.js"></script>
+    
+<!--git commit -m "criação de navbar e slider de imagens" 
+git push origin main-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
     
 </body>
 </html>
+
+
