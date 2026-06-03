@@ -2,199 +2,202 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>My first site</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/77b4ef7fc8.js" crossorigin="anonymous"></script>
+    <title>Sophia Vieira - DEV JR.</title>
 </head>
 <body>
 
-    <header class="navbar">
-        <div class "logo">MEU PROJETO</div>
-        <Nav>
-            <ul>
-                <li><a href="#">HOME</a></li>
-                <li><a href="#">SOBRE MIM</a></li>
-                <li><a href="#">PROJETOS</a></li>
-                <li><a href="#">CONTATOS</a></li>
-            </ul>
-        </Nav>
-    </header>
-    <!--Quadradinho superior azul com o Título-->
-    <body style="background-color: #f5f6f8; margin: 0; padding: 10px;font-family: 'Courier New', Courier, monospace, serif; box-shadow: 0 4px 5px rgba(0, 36, 99, 0.9);"></body>
-        <section style="text-align: center; background-color: #0a163d; padding: 5px; box-shadow: 0 4px 5px rgba(250, 250, 250, 0.2)  ;">  
-        </section>
-    <!-- quadrado branco com borda azul com meu perfil -->
-    <br>
-        <!-- QUADRADO BRANCO COM BORDA -->
-    <section style="text-align: center; background-color: #ffffff; border: 2px solid #ffffff; padding: 20px; width: 90%; height: 90%; margin: 0 auto; border-radius: 20px;box-shadow: 0 4px 5px rgba(0, 36, 99, 0.2);">
-         <section style="text-align: center; background-color: #17328a; padding-left: 10%; padding-right: 10%; box-shadow: 0 4px 5px rgba(0, 36, 99, 0.2);">
-            <h1 style="text-align: center; padding: auto; color:#ffffff;">Meu Perfil</h1>
-         </section>
-        <br>
-        </br>
-        <img src="https://picsum.photos/200"    
-        style="width: 150px; border-radius: 100px; border: 1px solid #ffffff;box-shadow: 0 4px 5px rgba(0, 36, 99, 0.5);" alt="foto de perfil">
-        <br>
-        </br>
 
-        <p style= "color:#192d3f; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif">   
-            Estou aprendendo HTML para criar meu primeiro site! Estou animado para compartilhar minhas ideias e projetos com o mundo. Fique ligado para mais atualizações!
-        </p>
-            <br>
-            </br>
-        <button style ="background-color: #17328a; color: white; padding: 10px 20px; border: none; border-radius: 5px; box-shadow: 0 4px 5px rgba(0, 36, 99, 0.9); cursor: pointer; font-size: 16px;">
-            CLIQUE AQUI!
-        </button>
-    </section>
-    
-    <section class="slider">
-        <div class="slider-content">
-            <input type="radio" name="btn-radio" id="radio1" checked>
-            <input type="radio" name="btn-radio" id="radio1">
-            <input type="radio" name="btn-radio" id="radio2">
-            <input type="radio" name="btn-radio" id="radio3">
-            <input type="radio" name="btn-radio" id="radio4">
-
-            <div class="slide-box first">
-                <img src="https://picsum.photos/id/10/800/400" alt="paisagem">
-            </div>
-
-            <div class="slide-box">
-                <img src="https://picsum.photos/id/20/800/400" alt="estudo">
-            </div>
-
-            <div class="slide-box">
-                <img src="https://picsum.photos/id/30/800/400" alt="caneca">
-            </div>
-    
-            <div class="slide-box">
-                <img src="https://picsum.photos/id/40/800/400" alt="gato">
-            </div>
-        
-            <div class="nav-auto">
-                <div class="auto-btn1"></div>
-                <div class="auto-btn2"></div>
-                <div class="auto-btn3"></div>
-                <div class="auto-btn4"></div>
+    <!-- Header -->
+    <header>
+        <div class="nav-bar">
+            <a href="#" class="logo">Sophia Vieira</a>
+            <div class="navigation">
+                <div class="nav-items">
+                    <a href="#home">Home</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#skills">Habilidades</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#contact ">Contatos (Em Breve)</a>
+                </div>
             </div>
         </div>
+    </header>
 
-             <div class="nav-manual">
-                <label for="radio1" class="manual-btn"></label>
-                <label for="radio2" class="manual-btn"></label>
-                <label for="radio3" class="manual-btn"></label>
-                <label for="radio4" class="manual-btn"></label>
+    <!-- Home -->
+    <section class="home flex-center" id="home">
+        <div class="home-container">
+            <div class="media-icons">
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
             </div>
-
+            <div class="info">
+                <h2>Ola, sou a Sophia,</h2>
+                <h3>Desenvolvedora <i class="fas fa-rocket"></i></h3>
+                <p> Eu crio websites impressionantes para o seu negócio e também 
+                aplicações para agilizar processos internos. (Esta página está em desenvolvimento, caso encontre algum bug ou erros
+                por favor me informe!)</p>
+                <a href="https://wa.me/5562995663568" target="blank" class="btn">Fale diretamente comigo <i class="fas fa-arrow-circle-right"></i></a>
+            </div>
+            <div class="home-img">
+                <img src="championship.jpg" alt="Sophia Vieira">
+            </div>
+        </div>
+        <a href="#sobre" class="scroll-down">Deslize para baixo<i class="fas fa-arrow-down"></i></a>
     </section>
 
-    <script src="js.js"></script>
-    
-<!--git commit -m "criação de navbar e slider de imagens" 
-git push origin main-->
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
+    <!-- Sobre Section -->
+
+    <section class="about section" id="about">
+        <div class="container flex-center">
+            <h1 class="section-title-01">Sobre</h1>
+            <h2 class="section-title-02">Sobre</h2>
+            <div class="content flex-center">
+                <div class="about-img">
+                    <img src="championship.jpg" alt="">
+                </div>
+                <div class="about-info">
+                    <div class="description">
+                    <h3>Eu me chamo Sophia,</h3>
+                    <h4>Aos poucos estou me tornando uma desenvolvedora<SPAN> Front-End</SPAN> e estou também me esforçando para aprimorar meus conhecimentos em <span>Back-End</span></h4>
+                    <p>Minha paixão é projetar e desenvolver websites, lojas online e serviços para clientes com um toque moderno e elegante. Estou aprendendo novas linguagues,
+                        para tornar a sua experiência ainda mais intuitiva e dinâmica. Confira meu portfólio.</p>
+                </div>
+                <ul class="professional-list">
+                    <li class="list-item">
+                        <h3>3+</h3>
+                        <span>Anos de experiência na FTC, <br> como Designer Thinker da equipe JUSTICE FTC TEAM.</span>
+                    </li>
+                    <li class="list-item">
+                        <h3>1</h3>
+                        <span>World Festival <br> em HOUSTON.</span>
+                    </li>
+                </ul>
+                <a href="./Lucas Guilherme Vieira da Silva.docx" class="btn">Download CV <i class="fas fa-download"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Habilidades Section -->
+    <section class="skills section" id="skills">
+        <div class="container flex-center">
+            <h1 class="section-title-01">Minhas Habilidades</h1>
+            <h2 class="section-title-02">Minhas Habilidades</h2>
+            <div class="content">
+                <div class="skills-description">
+                    <h3>Educação e Habilidades</h3>
+                    <p>Em 2024, matriculei-me no Sesi Planalto e participei da seletiva para integrar as equipes de robótica. A partir dessa decisão, iniciei minha trajetória no universo da robótica FIRST, desenvolvendo continuamente meus conhecimentos e habilidades na área desde então.</p>
+                </div>
+                <div class="skills-info education-all">
+                    <div class="education">
+                        <h4><label>Educação</label></h4>
+                        <ul class="edu-list">
+                            <li class="item">
+                                <span class="year">2025-2026</span>
+                                <p><span>Meu ano Rookie na Robótica</span> - Into The Deep</p>
+                            </li>
+                            <li class="item">
+                                <span class="year">2026-2027</span>
+                                <p><span>Classificação para o maior Torneio de Robótica do Mundo em HOUSTON</span> - Decode</p>
+                            </li>
+                             <li class="item">
+                                <span class="year">2026-2027</span>
+                                <p><span>Próxima Temporada(a espera do Desafio)</span> - Biobuzz</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="education">
+                        <h4><label>Habilidades</label></h4>
+                        <ul class="bars">
+                            <li class="bar">
+                                <div class="info">
+                                    <span>Edições Gráficas</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="line html"></div>
+                            </li>
+                            <li class="bar">
+                                <div class="info">
+                                    <span>Gerenciamento de Tarefas</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="line css"></div>
+                            </li>
+                            <li class="bar">
+                                <div class="info">
+                                    <span>Comunicação</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="line javascript"></div>
+                            </li>
+                            <li class="bar">
+                                <div class="info">
+                                    <span>Python</span>
+                                    <span>0%</span>
+                                </div>
+                                <div class="line python"></div>
+                            </li>
+                        
+                        </ul>
+                    </div>
+                </div>
+                <div class="skills-description">
+                    <h3>Trabalhos e Experiências</h3>
+                </div>
+                <div class="skills-info">
+                    <div class="experience-card">
+                        <div class="upper">
+                            <h3>Analista de Tecnologia da Informação</h3>
+                            <h5>Atual</h5>
+                            <span>Tempo Integral</span>
+                        </div>
+                        <div class="hr"></div>
+                        <h4><label>Geolab Ind. Farmacêutica</label></h4>
+                        <p>Suporte aos usuários, controle de notas, reparos e configurações de hardwares e softwares, treinamentos com usuários, avaliação de políticas e procedimentos de segurança, soluções informatizadas, manutenções em telefonia, impressoras, desktops, gerenciamento de instalações de novos de infraestrutura de rede corporativa</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="upper">
+                            <h3>Assistente de T.I</h3>
+                            <h5>02/2019 - 10/2020</h5>
+                            <span>Tempo Integral</span>
+                        </div>
+                        <div class="hr"></div>
+                        <h4><label>Geolab Ind. Farmacêutica</label></h4>
+                        <p>Suporte ao usuário de rede, montagem e manutenção de hardwares, telefonia, impressoras, manutenções na rede.</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="upper">
+                            <h3>Assistente Administrativo</h3>
+                            <h5>09/2017 - 04/2018</h5>
+                            <span>Tempo Integral</span>
+                        </div>
+                        <div class="hr"></div>
+                        <h4><label>Delta Agrícola LTDA</label></h4>
+                        <p>Auxiliar de escritório em geral, rotinas administrativas, entradas e saídas de materiais, controle de notas fiscais.</p>
+                    </div>
+                    <div class="experience-card">
+                        <div class="upper">
+                            <h3>Assistente de T.I</h3>
+                            <h5>04/2014- 03/2016</h5>
+                            <span>Meio Período</span>
+                        </div>
+                        <div class="hr"></div>
+                        <h4><label>Laboratório Teuto Brasileiro</label></h4>
+                        <p>Suporte ao usuário de rede, montagem e manutenção de hardwares, telefonia, impressoras, manutenções na rede.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./main.js"></script>
 </body>
-</html>
 
-
+</html>''
+>>>>>>> 91109f9 (Alualização 28/05)
